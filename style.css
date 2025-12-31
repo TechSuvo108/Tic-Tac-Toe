@@ -1,76 +1,141 @@
-*{
+/* ================= GLOBAL RESET ================= */
+* {
     margin: 0px;
     padding: 0px;
 }
 
-body{
+/* ================= BODY STYLING ================= */
+body {
     background-color: rgb(25, 129, 160);
     text-align: center;
 }
 
-h1{
+/* ================= TITLE ================= */
+h1 {
     font-size: 10vmin;
 }
 
-.container{
-    height:70vh;
+/* ================= GAME CONTAINER ================= */
+.container {
+    height: 70vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.game{
+/* ================= GAME GRID ================= */
+.game {
     height: 60vmin;
     width: 60vmin;
-    justify-content: center;
-    align-items: center;
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
     gap: 1.05vmin;
 }
 
-.box{
+/* ================= GAME BOX ================= */
+.box {
     height: 18vmin;
-    width:  18vmin;
+    width: 18vmin;
     border-radius: 1.2rem;
-    border:none;
+    border: none;
+    font-size: 8vmin;
     color: #b0413e;
     background-color: #ffffc7;
     box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
-    font-size: 8vmin;
 }
-.winmsg{
-    height:100vmin;
+
+/* ================= WIN MESSAGE ================= */
+.winmsg {
+    height: 100vmin;
     margin-top: 20vmin;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
-#newbtn{
+
+/* ================= BUTTONS ================= */
+#newbtn,
+#reset {
     height: 8vmin;
     width: 18vmin;
     font-size: 2.6vmin;
-    background-color:rgb(28, 27, 27);
-    color: rgba(255, 255, 255, 0.806);
-    border: none;
-    border-radius: 1.5rem;
-}
-#reset{
-    height: 8vmin;
-    width: 18vmin;
-    font-size: 2.6vmin;
-    background-color:rgb(28, 27, 27);
+    background-color: rgb(28, 27, 27);
     color: rgba(255, 255, 255, 0.806);
     border: none;
     border-radius: 1.5rem;
 }
 
-#win{
-    color:aliceblue;
+/* ================= WIN TEXT ================= */
+#win {
+    color: aliceblue;
     font-size: 10vmin;
 }
 
-.hide{
-    display:none;
+/* ================= HIDE UTILITY ================= */
+.hide {
+    display: none;
+}
+
+/* ================= RELOAD BUTTON ================= */
+#reload {
+    margin: 2vmin auto;
+    padding: 1.2vmin 4vmin;
+    font-size: 2.5vmin;
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+    color: white;
+    border: none;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Hover effect */
+#reload:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    background: linear-gradient(135deg, #99f2c8, #1f4037);
+}
+
+/* Active click effect */
+#reload:active {
+    transform: scale(0.95);
+}
+
+/* ================= MODE SELECTION OVERLAY ================= */
+.mode-box {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2vmin;
+    z-index: 100;
+}
+
+.mode-box h2 {
+    color: white;
+    font-size: 5vmin;
+    margin-bottom: 2vmin;
+}
+
+.mode-btn {
+    width: 40vmin;
+    padding: 2vmin;
+    font-size: 2.8vmin;
+    border: none;
+    border-radius: 2rem;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    transition: 0.3s;
+}
+
+.mode-btn:hover {
+    transform: scale(1.08);
 }

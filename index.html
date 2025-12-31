@@ -1,20 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tic-Tac-Toe Game</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+    <!-- ================= GAME MODE SELECTION OVERLAY ================= -->
+     
+    <!-- Shown at start to choose game mode -->
+    <div id="modeSelect" class="mode-box">
+        <h2>Select Game Mode</h2>
+        <button class="mode-btn" data-mode="1">👥 Player vs Player</button>
+        <button class="mode-btn" data-mode="2">🤖 Player vs Computer</button>
+    </div>
+    <!-- =============================================================== -->
+
+
+    <!-- ================= WIN MESSAGE SCREEN ================= -->
+    <!-- Appears when someone wins or game ends -->
     <div class="winmsg hide">
         <h2 id="win"> WINNER🥳🎉 </h2>
         <button id="newbtn">NEW GAME</button>
     </div>
+    <!-- ==================================================== -->
+
+
+    <!-- ================= MAIN GAME AREA ================= -->
     <main>
+
+        <!-- Game title -->
         <h1><b><i>Tic Tac Toe</i></b></h1>
+
+        <!-- Reload button to restart & reselect mode -->
+        <button id="reload">🔄 Change Mode</button>
+
+        <!-- Game grid container -->
         <div class="container">
             <div class="game">
+                <!-- 9 Tic Tac Toe boxes -->
                 <button class="box"></button>
                 <button class="box"></button>
                 <button class="box"></button>
@@ -26,11 +54,17 @@
                 <button class="box"></button>
             </div>
         </div>
-    </div>
-    <div>
-        <button id="reset">RESET GAME</button>
-    </div>
-    <script src="script.js"></script>
-</main>
+
+        <!-- Reset button -->
+        <div>
+            <button id="reset">RESET GAME</button>
+        </div>
+
+        <!-- JavaScript file -->
+        <script src="script.js"></script>
+
+    </main>
+    <!-- ================= END MAIN GAME AREA ================= -->
+
 </body>
 </html>
